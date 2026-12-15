@@ -1,5 +1,5 @@
 
-# Hi, I'm Lakshman 👋
+# Hi, I'm Lakshman.S 👋
 
 ### Cybersecurity Enthusiast | CSE Student | Python Developer
 
