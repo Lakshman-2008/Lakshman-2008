@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**Lakshman-2008/Lakshman-2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Lakshman 👋
 
-Here are some ideas to get you started:
+### Cybersecurity Enthusiast | CSE Student | Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a Computer Science Engineering student passionate about Cybersecurity, Network Security, Python Programming, and secure application development.
+
+## 🛡️ Technical Skills
+
+- Python Programming
+- Cybersecurity Fundamentals
+- Network Security
+- Web Application Security
+- SQL & DBMS
+- Flask
+- Git & GitHub
+
+## 🚀 Cybersecurity Projects
+
+I have developed 10 hands-on projects focused on cybersecurity and network security.
+
+Explore my repositories:
+
+- Secure Web Application
+- SENTINEL X – Intrusion Detection System
+- Secure File Encryption Using AES
+- Network Traffic Analysis
+- Incident Response Playbook
+- Advanced Network Security Monitoring System
+- VAPT Project
+
+Visit my GitHub repositories for the complete project collection.
+
+## 🎓 Education
+
+**B.E. Computer Science and Engineering**
+
+Panimalar Engineering College
+
+## 💻 Tools & Technologies
+
+Python | Flask | SQLite | MySQL | GitHub | VS Code
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Lakshman-2008
+- LinkedIn: https://www.linkedin.com/in/lakshman-s-346245384/
+
+---
+
+⭐ Thanks for visiting my profile!
